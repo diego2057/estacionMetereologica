@@ -1,4 +1,4 @@
-const API_URL = import.meta.env.VITE_API_URL ?? "/api";
+const API_URL = import.meta.env.VITE_API_URL ?? "https://lci557zt59.execute-api.us-east-1.amazonaws.com";
 const API_KEY = import.meta.env.VITE_API_KEY ?? "una_clave_larga_y_segura";
 
 const headers = { "x-api-key": API_KEY, "Content-Type": "application/json" };
